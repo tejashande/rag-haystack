@@ -1,0 +1,8 @@
+# Simple RAG System Requirements
+# This version uses only Python standard library - no external dependencies needed!
+
+# No additional packages required for:
+# - simple_search.py
+# - interactive_test.py
+
+# These files work with just Python 3.7+ standard library
